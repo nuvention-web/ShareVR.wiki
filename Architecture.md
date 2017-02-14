@@ -1,1 +1,1 @@
-![](http://imgur.com/a/YDwls)
+![](https://github.com/nuvention-web/Team-H/blob/master/Architecture_v1.png)
