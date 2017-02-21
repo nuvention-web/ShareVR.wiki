@@ -1,1 +1,1 @@
-![](https://github.com/nuvention-web/Team-H/blob/MVP-Slice/Architecture/Architecture_v2.png)
+![](https://github.com/nuvention-web/Team-H/blob/master/Architecture/Architecture_v2.png)
